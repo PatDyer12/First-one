@@ -81,6 +81,9 @@ HOLIDAY_CSS = """
         border-bottom-color:#d97706; }
 .hero h1 span { color:#fbbf24; }
 .kpi { background:#260c04; }
+"""
+
+TABLE_CSS = """
 .tg { width:100%; border-collapse:collapse; font-size:7.8pt; }
 .tg th { font-size:6.4pt; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); text-align:left; padding:5px 5px;
          border-bottom:1.5px solid var(--ink); }
@@ -414,8 +417,8 @@ def holiday_block(S):
     return h
 
 
-def td_block(S):
-    """Anytime-TD model and each player's Thanksgiving TD history (td_scorers.py)."""
+def td_block(S, holiday=None):
+    """Anytime-TD model (td_scorers.py), plus each player's Thanksgiving TD history on the holiday card."""
     path = os.path.join(DATA, "td_scorers.json")
     if not os.path.exists(path):
         return []
@@ -429,9 +432,9 @@ def td_block(S):
          f"{t['season']} player-games it never saw: clearly better than a position average (log loss {t['logloss']} vs "
          f"{t['base_logloss']}), and when it said 65%+ ({top.get('n', 0)} times, {top.get('said')}% on average) they scored "
          f"{top.get('happened')}%. No anytime-TD prices in the free feeds: <b>bet a player only if your book pays more than "
-         f"the fair odds.</b> It doesn't know tonight's rain in Buffalo, which should tilt that game toward the run.</div>",
+         f"the fair odds.</b> It doesn't know the weather: wind and rain tilt a game toward the run (see Weather Spots).</div>",
          "<table class='tg'><tr><th>Player</th><th>TD chance</th><th>Fair odds</th><th>Scored in (season)</th>"
-         "<th>Inside-10 touches</th><th>Team implied</th><th>Thanksgiving</th></tr>"]
+         "<th>Inside-10 touches</th><th>Team implied</th>" + ("<th>Thanksgiving</th>" if holiday else "") + "</tr>"]
     for r in D["model"][:16]:
         if not S.upcoming(next((g for g in S.rows if r["team"] in g.split(" @ ")), "")):
             continue
@@ -440,8 +443,10 @@ def td_block(S):
                  f"<td class='n'><b>{r['prob']:g}%</b></td><td class='n'>{r['fair']:+d}</td>"
                  f"<td class='n'>{r['td_games']}/{r['games']} games ({r['tds']} TD)</td>"
                  f"<td class='n'>{r['rz10']} ({r['rz10_share']}% of team)</td><td class='n'>{r['implied']:g}</td>"
-                 f"<td class='n'>{E(r['tg'])}</td></tr>")
+                 + (f"<td class='n'>{E(r['tg'])}</td>" if holiday else "") + "</tr>")
     h.append("</table>")
+    if not holiday:
+        return h
     hist = [x for x in D["history"] if x["tg_games"] >= 1]
     h += ["<h3>Best Thanksgiving touchdown records (today's players)</h3>",
           "<div class='note'>Every Thanksgiving game since 1999, any team. Rushing, receiving or return TDs (passing TDs don't "
@@ -500,12 +505,12 @@ def render(day=None, holiday=None):
         when = pd.Timestamp(day).strftime("%a %b %-d, %Y") if day else K.date_range(S)
         h = K.hero(S, "nfl", f"NFL · Thanksgiving · {when}", "Thanksgiving <span>Card</span>",
                    [(len(rows), "Bets"), (f"{risk:g}u", "Units"), (K.money(risk), "Risked")], accent="#6a230f")
-        h.insert(0, f"<style>{V2_CSS}{K.PROP_CSS}</style>")
+        h.insert(0, f"<style>{V2_CSS}{TABLE_CSS}{K.PROP_CSS}</style>")
         h.append(f"<style>{HOLIDAY_CSS}</style>")   # after the hero's own style so the holiday colors win
     else:
         h = K.hero(S, "nfl", f"NFL · Week {S.week} · {K.date_range(S)}", "Sunday <span>Card</span>",
                    [(len(rows), "Bets"), (f"{risk:g}u", "Units"), (K.money(risk), "Risked")])
-        h.insert(0, f"<style>{V2_CSS}{K.PROP_CSS}</style>")
+        h.insert(0, f"<style>{V2_CSS}{TABLE_CSS}{K.PROP_CSS}</style>")
     # page 1: the sheet
     h += ["<h2>The Sheet</h2>", "<div class='note'>Every bet on the card, by kickoff. Details for each are on the pages "
           "behind this one.</div>",
@@ -513,10 +518,10 @@ def render(day=None, holiday=None):
           "<th>Price</th><th>Signals</th><th style='text-align:right'>Units</th></tr>"]
     last_day = None
     for r in rows:
-        day, _, kick = S.when(r["game"]).partition(" · ")
-        if day != last_day:
-            h.append(f"<tr class='group'><td colspan='7'>{E(day)}</td></tr>")
-            last_day = day
+        dlabel, _, kick = S.when(r["game"]).partition(" · ")
+        if dlabel != last_day:
+            h.append(f"<tr class='group'><td colspan='7'>{E(dlabel)}</td></tr>")
+            last_day = dlabel
         h.append(f"<tr><td class='kick'>{E(kick.replace(' ET', ''))}</td><td class='lgc'>{S.logos(r['game'], 18)}</td>"
                  f"<td>{W.matchup(S, r['game'])}</td><td><span class='sbet'>{E(r['bet'])}</span><br>"
                  f"<span class='tier {r['tier'][0]}'>{E(r['tier'][1])}</span></td>"
@@ -527,15 +532,14 @@ def render(day=None, holiday=None):
     h.append("</table>")
     bet_games = {r["game"] for r in rows}
     h += ["<h3 style='margin-top:14px'>Passed</h3>", "<div class='passes'>"] + pass_list(S, F, bet_games) + ["</div>"]
-    if day:
-        h += watch_list(S, F)
+    h += watch_list(S, F)
     h.append("<div class='pagebreak'></div>")
     if holiday == "thanksgiving":
         h += holiday_block(S)
         h.append("<div class='pagebreak'></div>")
         h += stat_edges_block(S)
         h.append("<div class='pagebreak'></div>")
-        h += td_block(S)
+        h += td_block(S, holiday)
         h.append("<div class='pagebreak'></div>")
     # page 2: support for each bet
     h += ["<h2>Bet Detail</h2>", "<div class='note'>Each full-game bet with every signal behind it, its record, and the "
@@ -548,6 +552,9 @@ def render(day=None, holiday=None):
     if not day or any(S.upcoming(l["game"]) for l in tz.get("legs", []) + tz.get("skipped", [])):
         h += ["<h2>Teasers</h2>"] + K.teaser_block(S)
     h += ["<h2>Player Props</h2>"] + props_section(S)
+    if holiday != "thanksgiving":   # the holiday card has its own TD page up front
+        h.append("<div class='pagebreak'></div>")
+        h += td_block(S)
     h.append("<div class='pagebreak'></div>")
     # game by game
     h += ["<h2>Game by Game</h2>", "<div class='note'>Every game on the slate. Records and streaks are context: on their "

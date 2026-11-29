@@ -254,6 +254,11 @@ def sharp_check(sport, plays):
     to each play's backup."""
     raw = os.path.join(HERE, "data", f"market_{sport}_raw.json")
     if not os.path.exists(raw) or (pd.Timestamp.now().timestamp() - os.path.getmtime(raw)) > 12 * 3600:
+        for p in plays:   # no sharp prices to check against (no Odds API key): a model-only play stays at half size
+            if p["signals"] == ["Model"] and p["units"] > 0.5:
+                p["units"], p["tier"] = 0.5, "Play"
+                p["backup"].append({"title": "Sharp check", "text": "Not available today (no Pinnacle prices), so the model "
+                                    "alone plays at half size."})
         return plays, []
     import market as MK
     events = json.load(open(raw))
