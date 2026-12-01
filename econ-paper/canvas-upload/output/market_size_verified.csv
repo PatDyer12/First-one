@@ -1,0 +1,34 @@
+"franchID","location","first_season","last_season","metro_area","cbsa_code","canada_cma_pop_2021","mlb_teams_in_metro","population_source","census_name","population"
+"ANA","Anaheim",1987,2025,"Los Angeles-Long Beach-Anaheim, CA","31080",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Los Angeles-Long Beach-Anaheim, CA",13200998
+"ARI","Phoenix",1998,2025,"Phoenix-Mesa-Chandler, AZ","38060",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Phoenix-Mesa-Chandler, AZ",4845832
+"ATL","Atlanta",1987,2025,"Atlanta-Sandy Springs-Alpharetta, GA","12060",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Atlanta-Sandy Springs-Alpharetta, GA",6089815
+"BAL","Baltimore",1987,2025,"Baltimore-Columbia-Towson, MD","12580",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Baltimore-Columbia-Towson, MD",2844510
+"BOS","Boston",1987,2025,"Boston-Cambridge-Newton, MA-NH","14460",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Boston-Cambridge-Newton, MA-NH",4941632
+"CHC","Chicago",1987,2025,"Chicago-Naperville-Elgin, IL-IN-WI","16980",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Chicago-Naperville-Elgin, IL-IN-WI",9618502
+"CHW","Chicago",1987,2025,"Chicago-Naperville-Elgin, IL-IN-WI","16980",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Chicago-Naperville-Elgin, IL-IN-WI",9618502
+"CIN","Cincinnati",1987,2025,"Cincinnati, OH-KY-IN","17140",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Cincinnati, OH-KY-IN",2256884
+"CLE","Cleveland",1987,2025,"Cleveland-Elyria, OH","17460",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Cleveland-Elyria, OH",2088251
+"COL","Denver",1993,2025,"Denver-Aurora-Lakewood, CO","19740",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Denver-Aurora-Lakewood, CO",2963821
+"DET","Detroit",1987,2025,"Detroit-Warren-Dearborn, MI","19820",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Detroit-Warren-Dearborn, MI",4392041
+"FLA","Miami",1993,2025,"Miami-Fort Lauderdale-Pompano Beach, FL","33100",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Miami-Fort Lauderdale-Pompano Beach, FL",6138333
+"HOU","Houston",1987,2025,"Houston-The Woodlands-Sugar Land, TX","26420",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Houston-The Woodlands-Sugar Land, TX",7122240
+"KCR","Kansas City",1987,2025,"Kansas City, MO-KS","28140",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Kansas City, MO-KS",2192035
+"LAD","Los Angeles",1987,2025,"Los Angeles-Long Beach-Anaheim, CA","31080",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Los Angeles-Long Beach-Anaheim, CA",13200998
+"MIL","Milwaukee",1987,2025,"Milwaukee-Waukesha, WI","33340",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Milwaukee-Waukesha, WI",1574731
+"MIN","Minneapolis",1987,2025,"Minneapolis-St. Paul-Bloomington, MN-WI","33460",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Minneapolis-St. Paul-Bloomington, MN-WI",3690261
+"NYM","New York",1987,2025,"New York-Newark-Jersey City, NY-NJ-PA","35620",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","New York-Newark-Jersey City, NY-NJ-PA",20140470
+"NYY","New York",1987,2025,"New York-Newark-Jersey City, NY-NJ-PA","35620",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","New York-Newark-Jersey City, NY-NJ-PA",20140470
+"OAK","Oakland",1987,2024,"San Francisco-Oakland-Berkeley, CA","41860",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","San Francisco-Oakland-Berkeley, CA",4749008
+"OAK","Sacramento",2025,2025,"Sacramento-Roseville-Folsom, CA","40900",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Sacramento-Roseville-Folsom, CA",2397382
+"PHI","Philadelphia",1987,2025,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD","37980",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",6245051
+"PIT","Pittsburgh",1987,2025,"Pittsburgh, PA","38300",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Pittsburgh, PA",2370930
+"SDP","San Diego",1987,2025,"San Diego-Chula Vista-Carlsbad, CA","41740",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","San Diego-Chula Vista-Carlsbad, CA",3298634
+"SEA","Seattle",1987,2025,"Seattle-Tacoma-Bellevue, WA","42660",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Seattle-Tacoma-Bellevue, WA",4018762
+"SFG","San Francisco",1987,2024,"San Francisco-Oakland-Berkeley, CA","41860",NA,2,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","San Francisco-Oakland-Berkeley, CA",4749008
+"SFG","San Francisco",2025,2025,"San Francisco-Oakland-Berkeley, CA","41860",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","San Francisco-Oakland-Berkeley, CA",4749008
+"STL","St. Louis",1987,2025,"St. Louis, MO-IL","41180",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","St. Louis, MO-IL",2820253
+"TBD","Tampa Bay",1998,2025,"Tampa-St. Petersburg-Clearwater, FL","45300",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Tampa-St. Petersburg-Clearwater, FL",3175275
+"TEX","Arlington",1987,2025,"Dallas-Fort Worth-Arlington, TX","19100",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Dallas-Fort Worth-Arlington, TX",7637387
+"TOR","Toronto",1987,2025,"Toronto CMA, ON","",6202225,1,"Statistics Canada, 2021 Census (CMA)",NA,6202225
+"WSN","Montreal",1987,2004,"Montreal CMA, QC","",4291732,1,"Statistics Canada, 2021 Census (CMA)",NA,4291732
+"WSN","Washington",2005,2025,"Washington-Arlington-Alexandria, DC-VA-MD-WV","47900",NA,1,"U.S. Census Bureau, Vintage 2021, April 1 2020 base","Washington-Arlington-Alexandria, DC-VA-MD-WV",6385162

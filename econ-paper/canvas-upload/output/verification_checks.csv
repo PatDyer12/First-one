@@ -1,0 +1,4 @@
+"check","n","correlation","median_abs_pct_diff"
+"Lahman vs. Spotrac relative payroll, 2011-2016",180,0.961400019768229,6.442874261593
+"Spotrac vs. Cot's year-end relative payroll, 2011-2025",450,0.987728288085642,2.71693862649615
+"Lahman vs. Cot's opening-day relative payroll, 2000-2016",510,0.989114660552168,0.507238224823681
