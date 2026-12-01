@@ -185,8 +185,8 @@ def main():
               "{{T_TESTS}}": tests_table(), "{{T_ROBUST}}": robust_table(),
               "{{T_SECOND}}": second_table}
     for key, value in tables.items():
-        assert key in html, key
         html = html.replace(key, value)
+    assert "{{" not in html
     for fig in FIGURES:
         shutil.copy(os.path.join(OUTPUT, fig), os.path.join(HERE, fig))
     out_html = os.path.join(HERE, "paper.html")

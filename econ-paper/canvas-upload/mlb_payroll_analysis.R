@@ -492,7 +492,7 @@ era_slopes(m3_fe)
 
 
 # -----------------------------------------------------------------------------
-# 13. Secondary analyses
+# 13. Additional analyses (exploratory; not reported in the first draft)
 # -----------------------------------------------------------------------------
 # (a) Payroll concentration, 1988-2016: does putting more of the payroll into
 #     one player help or hurt, holding total payroll fixed?
@@ -562,7 +562,8 @@ arrows(x, slopes_m3$wins_ci_low, x, slopes_m3$wins_ci_high, angle = 90, code = 3
        length = 0.06, col = "#1F4E79", lwd = 2)
 dev.off()
 
-# Figure 3: payroll inequality and competitive balance over time
+# Extra figure: payroll inequality and competitive balance over time
+# (exploratory; not reported in the first draft)
 png("output/figure3_inequality_balance.png", width = 2100, height = 1400, res = 250)
 par(mfrow = c(2, 1), mar = c(2.5, 4.5, 1.2, 1), oma = c(1.5, 0, 0, 0))
 yl <- c(0, 0.55)
