@@ -1,0 +1,9 @@
+"","N","Mean","SD","Min","Max"
+"Winning percentage",600,0.5,0.0746,0.2531,0.7167
+"Wins (per 162 games)",600,80.9976,12.082,41,116.1
+"Opening-day payroll ($ millions)",600,116.6824,55.7045,14.9985,330.6859
+"Relative payroll (team / league avg.)",600,1,0.3866,0.1934,2.5099
+"Market population per team (millions)",600,4.7006,2.2378,1.5747,10.041
+"Last season's winning percentage",600,0.5,0.0743,0.2531,0.7167
+"Made playoffs (1 = yes)",600,0.3367,0.473,0,1
+"Recent era, 2016-2025 (1 = yes)",600,0.5,0.5004,0,1
