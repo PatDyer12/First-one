@@ -48,14 +48,19 @@ logged,tier,game_id,game,market,side,book,bet,line,odds,win_prob,ev,stake,placed
 2026-11-08 13:36,Close road team ML,2026_09_GB_NE,GB @ NE,ml,away,FanDuel,GB ML,,150,0.0,0.0,0.005,yes,,154.0,,-0.0304,W,1.5
 2026-11-26 14:34,BET,2026_12_DEN_PIT,DEN @ PIT,total,over,DraftKings,Over 36.5,36.5,-119,0.56,0.031,0.0092,yes,36.5,-112.0,0.0,,L,-1.0
 2026-11-26 14:34,Close road team,2026_12_CHI_DET,CHI @ DET,spread,away,DraftKings,CHI -1.5,-1.5,100,0.0,0.0,0.005,yes,-1.5,-103.0,0.0,,W,1.0
-2026-11-26 14:34,Close road team,2026_12_NE_LAC,NE @ LAC,spread,away,DraftKings,NE -1.5,-1.5,-101,0.0,0.0,0.005,yes,-3.0,-118.0,1.5,,,
-2026-11-26 14:34,Close road team,2026_12_SEA_SF,SEA @ SF,spread,away,DraftKings,SEA +2.5,2.5,-101,0.0,0.0,0.005,yes,-1.5,-108.0,4.0,,,
+2026-11-26 14:34,Close road team,2026_12_NE_LAC,NE @ LAC,spread,away,DraftKings,NE -1.5,-1.5,-101,0.0,0.0,0.005,yes,-3.0,-117.0,1.5,,W,0.9900990099009901
+2026-11-26 14:34,Close road team,2026_12_SEA_SF,SEA @ SF,spread,away,DraftKings,SEA +2.5,2.5,-101,0.0,0.0,0.005,yes,-1.5,-104.0,4.0,,L,-1.0
 2026-11-26 14:34,Close road team ML,2026_12_CHI_DET,CHI @ DET,ml,away,DraftKings,CHI ML,,-116,0.0,0.0,0.005,yes,,-116.0,,-0.0194,W,0.8620689655172413
-2026-11-26 14:34,Close road team ML,2026_12_NE_LAC,NE @ LAC,ml,away,DraftKings,NE ML,,-118,0.0,0.0,0.005,yes,,-178.0,,0.0812,,
-2026-11-26 14:34,Close road team ML,2026_12_SEA_SF,SEA @ SF,ml,away,DraftKings,SEA ML,,124,0.0,0.0,0.005,yes,,-120.0,,0.078,,
-2026-11-26 14:34,Buy-low underdog,2026_12_BAL_HOU,BAL @ HOU,spread,away,DraftKings,BAL +6.5,6.5,-107,0.0,0.0,0.005,yes,6.5,-106.0,0.0,,,
-2026-11-26 14:36,Upset letdown,2026_12_WAS_ARI,WAS @ ARI,spread,home,DraftKings,ARI +6.5,-6.5,-102,0.0,0.0,0.005,yes,-6.5,-110.0,0.0,,,
-2026-11-29 17:51,BET,2026_12_NO_CIN,NO @ CIN,total,over,DraftKings,Over 47.5,47.5,-105,0.528,0.031,0.008100000000000001,yes,47.5,-112.0,0.0,,,
-2026-11-29 17:51,Wind under,2026_12_SEA_SF,SEA @ SF,total,under,DraftKings,Under 40.5,40.5,-111,0.0,0.0,0.005,yes,40.5,-111.0,0.0,,,
-2026-11-29 17:51,Buy-low underdog,2026_12_ATL_MIN,ATL @ MIN,spread,away,DraftKings,ATL +6.5,6.5,-102,0.0,0.0,0.005,yes,6.5,-102.0,0.0,,,
-2026-11-29 17:51,Buy-low underdog,2026_12_NE_LAC,NE @ LAC,spread,home,DraftKings,LAC +3,-3.0,-102,0.0,0.0,0.005,yes,-3.0,-102.0,0.0,,,
+2026-11-26 14:34,Close road team ML,2026_12_NE_LAC,NE @ LAC,ml,away,DraftKings,NE ML,,-118,0.0,0.0,0.005,yes,,-178.0,,0.0812,W,0.847457627118644
+2026-11-26 14:34,Close road team ML,2026_12_SEA_SF,SEA @ SF,ml,away,DraftKings,SEA ML,,124,0.0,0.0,0.005,yes,,-115.0,,0.0688,L,-1.0
+2026-11-26 14:34,Buy-low underdog,2026_12_BAL_HOU,BAL @ HOU,spread,away,DraftKings,BAL +6.5,6.5,-107,0.0,0.0,0.005,yes,6.5,-106.0,0.0,,W,0.9345794392523364
+2026-11-26 14:36,Upset letdown,2026_12_WAS_ARI,WAS @ ARI,spread,home,DraftKings,ARI +6.5,-6.5,-102,0.0,0.0,0.005,yes,-6.0,-106.0,0.5,,L,-1.0
+2026-11-29 17:51,BET,2026_12_NO_CIN,NO @ CIN,total,over,DraftKings,Over 47.5,47.5,-105,0.528,0.031,0.008100000000000001,yes,47.5,-112.0,0.0,,L,-1.0
+2026-11-29 17:51,Wind under,2026_12_SEA_SF,SEA @ SF,total,under,DraftKings,Under 40.5,40.5,-111,0.0,0.0,0.005,yes,40.5,-111.0,0.0,,W,0.9009009009009009
+2026-11-29 17:51,Buy-low underdog,2026_12_ATL_MIN,ATL @ MIN,spread,away,DraftKings,ATL +6.5,6.5,-102,0.0,0.0,0.005,yes,6.5,-102.0,0.0,,L,-1.0
+2026-11-29 17:51,Buy-low underdog,2026_12_NE_LAC,NE @ LAC,spread,home,DraftKings,LAC +3,-3.0,-102,0.0,0.0,0.005,yes,-3.0,-102.0,0.0,,L,-1.0
+2026-12-03 20:04,BET,2026_13_CAR_MIN,CAR @ MIN,total,over,DraftKings,Over 44.5,44.5,-103,0.5429999999999999,0.071,0.0182,yes,44.5,-103.0,0.0,,,
+2026-12-03 20:04,Close road team,2026_13_JAX_CHI,JAX @ CHI,spread,away,DraftKings,JAX +3,3.0,-107,0.0,0.0,0.005,yes,3.0,-107.0,0.0,,,
+2026-12-03 20:04,Close road team ML,2026_13_JAX_CHI,JAX @ CHI,ml,away,DraftKings,JAX ML,,135,0.0,0.0,0.005,yes,,135.0,,-0.0223,,
+2026-12-03 20:04,Buy-low underdog,2026_13_LAC_TB,LAC @ TB,spread,away,DraftKings,LAC +6,6.0,-107,0.0,0.0,0.005,yes,6.0,-107.0,0.0,,,
+2026-12-03 20:04,Upset letdown,2026_13_PHI_ARI,PHI @ ARI,spread,home,DraftKings,ARI +4.5,-4.5,-110,0.0,0.0,0.005,yes,,,,,,
