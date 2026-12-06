@@ -59,8 +59,10 @@ logged,tier,game_id,game,market,side,book,bet,line,odds,win_prob,ev,stake,placed
 2026-11-29 17:51,Wind under,2026_12_SEA_SF,SEA @ SF,total,under,DraftKings,Under 40.5,40.5,-111,0.0,0.0,0.005,yes,40.5,-111.0,0.0,,W,0.9009009009009009
 2026-11-29 17:51,Buy-low underdog,2026_12_ATL_MIN,ATL @ MIN,spread,away,DraftKings,ATL +6.5,6.5,-102,0.0,0.0,0.005,yes,6.5,-102.0,0.0,,L,-1.0
 2026-11-29 17:51,Buy-low underdog,2026_12_NE_LAC,NE @ LAC,spread,home,DraftKings,LAC +3,-3.0,-102,0.0,0.0,0.005,yes,-3.0,-102.0,0.0,,L,-1.0
-2026-12-03 20:04,BET,2026_13_CAR_MIN,CAR @ MIN,total,over,DraftKings,Over 44.5,44.5,-103,0.5429999999999999,0.071,0.0182,yes,44.5,-103.0,0.0,,,
-2026-12-03 20:04,Close road team,2026_13_JAX_CHI,JAX @ CHI,spread,away,DraftKings,JAX +3,3.0,-107,0.0,0.0,0.005,yes,3.0,-107.0,0.0,,,
-2026-12-03 20:04,Close road team ML,2026_13_JAX_CHI,JAX @ CHI,ml,away,DraftKings,JAX ML,,135,0.0,0.0,0.005,yes,,135.0,,-0.0223,,
-2026-12-03 20:04,Buy-low underdog,2026_13_LAC_TB,LAC @ TB,spread,away,DraftKings,LAC +6,6.0,-107,0.0,0.0,0.005,yes,6.0,-107.0,0.0,,,
-2026-12-03 20:04,Upset letdown,2026_13_PHI_ARI,PHI @ ARI,spread,home,DraftKings,ARI +4.5,-4.5,-110,0.0,0.0,0.005,yes,,,,,,
+2026-12-03 20:04,BET,2026_13_CAR_MIN,CAR @ MIN,total,over,DraftKings,Over 44.5,44.5,-103,0.5429999999999999,0.071,0.0182,yes,44.5,-107.0,0.0,,,
+2026-12-03 20:04,Close road team,2026_13_JAX_CHI,JAX @ CHI,spread,away,DraftKings,JAX +3,3.0,-107,0.0,0.0,0.005,yes,3.0,-105.0,0.0,,,
+2026-12-03 20:04,Close road team ML,2026_13_JAX_CHI,JAX @ CHI,ml,away,DraftKings,JAX ML,,135,0.0,0.0,0.005,yes,,141.0,,-0.0329,,
+2026-12-03 20:04,Buy-low underdog,2026_13_LAC_TB,LAC @ TB,spread,away,DraftKings,LAC +6,6.0,-107,0.0,0.0,0.005,yes,6.0,-112.0,0.0,,,
+2026-12-03 20:04,Upset letdown,2026_13_PHI_ARI,PHI @ ARI,spread,home,DraftKings,ARI +4.5,-4.5,-110,0.0,0.0,0.005,yes,-3.5,-101.0,1.0,,,
+2026-12-06 02:32,Wind under,2026_13_WAS_TEN,WAS @ TEN,total,under,DraftKings,Under 42.5,42.5,-109,0.0,0.0,0.005,yes,42.5,-109.0,0.0,,,
+2026-12-06 02:32,West-coast early kickoff,2026_13_SF_NYG,SF @ NYG,spread,away,DraftKings,SF -7.5,-7.5,-104,0.0,0.0,0.005,yes,,,,,,
